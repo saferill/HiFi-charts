@@ -663,9 +663,9 @@
       "name": "Top Hits - Sri Lanka",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Sri Lanka",
       "country": "lk",
-      "youtubePlaylistId": "PLiDApY8lDwFB390wSJtl9avivwSB4b7Li",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLiDApY8lDwFB390wSJtl9avivwSB4b7Li",
-      "createdAt": "2026-12-13T09:21:00Z"
+      "youtubePlaylistId": "PLlYKDqBVDxX1mMz5joYfNi5Yo5FlJ5qbF",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PLlYKDqBVDxX1mMz5joYfNi5Yo5FlJ5qbF",
+      "createdAt": "2026-12-14T01:27:22Z"
     },
     {
       "id": "chart-np-top50",
@@ -780,9 +780,9 @@
       "name": "Top Hits - Latvia",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Latvia",
       "country": "lv",
-      "youtubePlaylistId": "PLKKzD37zZHFqAGgI7BrVdPYODmsosOsO7",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLKKzD37zZHFqAGgI7BrVdPYODmsosOsO7",
-      "createdAt": "2026-12-10T21:34:27Z"
+      "youtubePlaylistId": "PLY8ramunnGRrOdSEMpxaUbGDSh7zg19DT",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PLY8ramunnGRrOdSEMpxaUbGDSh7zg19DT",
+      "createdAt": "2026-12-14T01:27:22Z"
     },
     {
       "id": "chart-ma-top50",
@@ -852,9 +852,9 @@
       "name": "Top Hits - Cuba",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Cuba",
       "country": "cu",
-      "youtubePlaylistId": "PL2FjpPvL8NrKg63aJx-H7FQBwyLccwiac",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PL2FjpPvL8NrKg63aJx-H7FQBwyLccwiac",
-      "createdAt": "2026-12-13T09:21:00Z"
+      "youtubePlaylistId": "PLXfohW9epEeabnXe9mgq2zJmQqdXZ9hxg",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PLXfohW9epEeabnXe9mgq2zJmQqdXZ9hxg",
+      "createdAt": "2026-12-14T01:27:22Z"
     },
     {
       "id": "chart-ve-top50",
@@ -931,7 +931,7 @@
   ],
   "meta": {
     "total": 103,
-    "weekStart": "2026-12-07T00:00:00Z",
-    "weekEnd": "2026-12-13T23:59:59Z"
+    "weekStart": "2026-12-14T00:00:00Z",
+    "weekEnd": "2026-12-20T23:59:59Z"
   }
 }
