@@ -344,15 +344,6 @@
       "createdAt": "2026-11-13T06:51:52Z"
     },
     {
-      "id": "chart-ie-top50",
-      "name": "Top 100 - Ireland",
-      "description": "Tangga lagu resmi YouTube Music paling populer di Ireland",
-      "country": "ie",
-      "youtubePlaylistId": "PL4fGSI1pDJn574980IA4DVKDl8PDskrCj",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PL4fGSI1pDJn574980IA4DVKDl8PDskrCj",
-      "createdAt": "2026-11-13T06:51:52Z"
-    },
-    {
       "id": "chart-il-top50",
       "name": "Top 100 - Israel",
       "description": "Tangga lagu resmi YouTube Music paling populer di Israel",
@@ -645,9 +636,9 @@
       "name": "Top Hits - Pakistan",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Pakistan",
       "country": "pk",
-      "youtubePlaylistId": "PLy_wKxVmWb4awLwIktp2HWzj82rJAZqmp",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLy_wKxVmWb4awLwIktp2HWzj82rJAZqmp",
-      "createdAt": "2026-11-13T06:51:52Z"
+      "youtubePlaylistId": "PL6Y2WZ7KOuNxArFrXrbnxYb3L5Rt9KnWk",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PL6Y2WZ7KOuNxArFrXrbnxYb3L5Rt9KnWk",
+      "createdAt": "2026-12-16T06:50:13Z"
     },
     {
       "id": "chart-bd-top50",
@@ -717,18 +708,18 @@
       "name": "Top Hits - Armenia",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Armenia",
       "country": "am",
-      "youtubePlaylistId": "PLMmVJHHEJ42-Keek1B123zI_4niFrSWPX",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLMmVJHHEJ42-Keek1B123zI_4niFrSWPX",
-      "createdAt": "2026-12-15T13:32:52Z"
+      "youtubePlaylistId": "PLReI40KGodv7r2xNo3OsL-kIa2NvTA6Bn",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PLReI40KGodv7r2xNo3OsL-kIa2NvTA6Bn",
+      "createdAt": "2026-12-16T06:50:13Z"
     },
     {
       "id": "chart-gr-top50",
       "name": "Top Hits - Greece",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Greece",
       "country": "gr",
-      "youtubePlaylistId": "PLay3tnAtOOkD9mEPyDfTEck0tQKehbULA",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLay3tnAtOOkD9mEPyDfTEck0tQKehbULA",
-      "createdAt": "2026-12-15T13:32:52Z"
+      "youtubePlaylistId": "PLDAdWcDpOZ8Hv__2lHE2uu5_612rpqfFn",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PLDAdWcDpOZ8Hv__2lHE2uu5_612rpqfFn",
+      "createdAt": "2026-12-16T06:50:13Z"
     },
     {
       "id": "chart-hr-top50",
@@ -780,9 +771,9 @@
       "name": "Top Hits - Latvia",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Latvia",
       "country": "lv",
-      "youtubePlaylistId": "PLY8ramunnGRrOdSEMpxaUbGDSh7zg19DT",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLY8ramunnGRrOdSEMpxaUbGDSh7zg19DT",
-      "createdAt": "2026-12-15T13:32:52Z"
+      "youtubePlaylistId": "PLKKzD37zZHFqAGgI7BrVdPYODmsosOsO7",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PLKKzD37zZHFqAGgI7BrVdPYODmsosOsO7",
+      "createdAt": "2026-12-16T06:50:13Z"
     },
     {
       "id": "chart-ma-top50",
@@ -834,9 +825,9 @@
       "name": "Top Hits - Ethiopia",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Ethiopia",
       "country": "et",
-      "youtubePlaylistId": "PLbFwajYWEkFBEV9DIUxLip1k-aDbeXhES",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLbFwajYWEkFBEV9DIUxLip1k-aDbeXhES",
-      "createdAt": "2026-11-26T13:19:58Z"
+      "youtubePlaylistId": "PLy65qis52RcDM0Jl39060p5p_ZYdtq4ga",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PLy65qis52RcDM0Jl39060p5p_ZYdtq4ga",
+      "createdAt": "2026-12-16T06:50:13Z"
     },
     {
       "id": "chart-jm-top50",
@@ -852,9 +843,9 @@
       "name": "Top Hits - Cuba",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Cuba",
       "country": "cu",
-      "youtubePlaylistId": "PLRLZp2jjL-6ULXWgsl_aj9CZKOsdclv0v",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLRLZp2jjL-6ULXWgsl_aj9CZKOsdclv0v",
-      "createdAt": "2026-12-15T13:32:52Z"
+      "youtubePlaylistId": "PLXfohW9epEeabnXe9mgq2zJmQqdXZ9hxg",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PLXfohW9epEeabnXe9mgq2zJmQqdXZ9hxg",
+      "createdAt": "2026-12-16T06:50:13Z"
     },
     {
       "id": "chart-ve-top50",
@@ -930,7 +921,7 @@
     }
   ],
   "meta": {
-    "total": 103,
+    "total": 102,
     "weekStart": "2026-12-14T00:00:00Z",
     "weekEnd": "2026-12-20T23:59:59Z"
   }
