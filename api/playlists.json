@@ -663,9 +663,9 @@
       "name": "Top Hits - Sri Lanka",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Sri Lanka",
       "country": "lk",
-      "youtubePlaylistId": "PLiDApY8lDwFB390wSJtl9avivwSB4b7Li",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLiDApY8lDwFB390wSJtl9avivwSB4b7Li",
-      "createdAt": "2026-12-27T20:15:14Z"
+      "youtubePlaylistId": "PL3NiAFiZvGxSjfspuyMldy11U5BjdC0cG",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PL3NiAFiZvGxSjfspuyMldy11U5BjdC0cG",
+      "createdAt": "2026-12-28T01:47:18Z"
     },
     {
       "id": "chart-np-top50",
@@ -681,9 +681,9 @@
       "name": "Top Hits - Kazakhstan",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Kazakhstan",
       "country": "kz",
-      "youtubePlaylistId": "PLCKUnDIMqgY9VawPJutNyGv6RZoS7VYIq",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLCKUnDIMqgY9VawPJutNyGv6RZoS7VYIq",
-      "createdAt": "2026-12-27T20:15:14Z"
+      "youtubePlaylistId": "PL0ElZS-N-ZUBXpAcSI3vx4eKuB6YQ3oD2",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PL0ElZS-N-ZUBXpAcSI3vx4eKuB6YQ3oD2",
+      "createdAt": "2026-12-28T01:47:18Z"
     },
     {
       "id": "chart-uz-top50",
@@ -852,9 +852,9 @@
       "name": "Top Hits - Cuba",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Cuba",
       "country": "cu",
-      "youtubePlaylistId": "PLXfohW9epEeabnXe9mgq2zJmQqdXZ9hxg",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLXfohW9epEeabnXe9mgq2zJmQqdXZ9hxg",
-      "createdAt": "2026-12-27T20:15:14Z"
+      "youtubePlaylistId": "PL2FjpPvL8NrKg63aJx-H7FQBwyLccwiac",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PL2FjpPvL8NrKg63aJx-H7FQBwyLccwiac",
+      "createdAt": "2026-12-28T01:47:18Z"
     },
     {
       "id": "chart-ve-top50",
@@ -897,9 +897,9 @@
       "name": "Top Hits - Kuwait",
       "description": "Kompilasi lagu populer dan tangga lagu pilihan di Kuwait",
       "country": "kw",
-      "youtubePlaylistId": "PLFgquLnL59amMTapiJfihYFyyHSJYzi6s",
-      "youtubeUrl": "https://music.youtube.com/playlist?list=PLFgquLnL59amMTapiJfihYFyyHSJYzi6s",
-      "createdAt": "2026-12-27T07:56:14Z"
+      "youtubePlaylistId": "PLMmVJHHEJ429dyDMIrhacPqsruUzIjCkl",
+      "youtubeUrl": "https://music.youtube.com/playlist?list=PLMmVJHHEJ429dyDMIrhacPqsruUzIjCkl",
+      "createdAt": "2026-12-28T01:47:18Z"
     },
     {
       "id": "chart-qa-top50",
@@ -931,7 +931,7 @@
   ],
   "meta": {
     "total": 103,
-    "weekStart": "2026-12-21T00:00:00Z",
-    "weekEnd": "2026-12-27T23:59:59Z"
+    "weekStart": "2026-12-28T00:00:00Z",
+    "weekEnd": "2027-01-03T23:59:59Z"
   }
 }
